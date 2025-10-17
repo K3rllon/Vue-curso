@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Aula 02</title>
+</head>
+<body class="tela">
+    <div id="app" class="div">
+        <botao-clique class="botao" mensagem="Clique neste Botão"></botao-clique>
+        <div class="soma">
+            <h1> Soma: {{ resultadoSoma }} </h1>
+            <input type="number" v-model = "numero" @keyup.enter = "somar()" class="inputSoma"></input>
+        </div>
+        <div class="listaItens">
+            <div v-for="item in itens" class="itens">
+                <p>{{item.nome}} - {{item.preco}}</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
