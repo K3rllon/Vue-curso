@@ -1,39 +1,137 @@
-.botao{
-    color: black;
-    background-color: greenyellow;
-    font-size: 30px;
+/* ======== ESTILO GERAL ======== */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #d4fc79, #96e6a1);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
 
-.div{
-    margin-left: 800px;
-    justify-content: center;
-    align-items: center;
-    margin-top: 350px;
+/* ======== CONTAINER ======== */
+.container {
+  background-color: #ffffffd8;
+  padding: 50px 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 400px;
+  animation: fadeIn 1s ease;
+  backdrop-filter: blur(5px);
 }
 
-.tela{
-    background-color: antiquewhite;
+/* ======== TÍTULOS ======== */
+.titulo {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 1.8em;
 }
 
-.inputSoma{
-    background-color: transparent;
-    font-size: 20px;
-    border-radius: 10px;
+/* ======== BOTÃO GENÉRICO ======== */
+.botao {
+  display: inline-block;
+  color: #000;
+  background: linear-gradient(135deg, #a6ff73, #81fbb8);
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 25px;
 }
 
-.listaItens{
-    height: 20%;
-    width: 20%;
-    background-color: greenyellow;
-    margin: 10px;
+.botao:hover {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, #7aff9a, #5efca2);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 
-.itens{
-    font-size: 15px;
-    color: black;
+/* ======== SEÇÃO DE SOMA ======== */
+.soma {
+  background-color: #f7fff2;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.1);
 }
 
-input:focus {
-  background-color: greenyellow;
+.resultado {
+  color: #27ae60;
+  margin: 10px 0;
+  font-size: 2.2em;
+}
+
+.inputSoma {
+  background-color: #fff;
+  font-size: 18px;
+  border: 2px solid #9be52e;
+  border-radius: 10px;
+  padding: 10px;
+  width: 80%;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.inputSoma:focus {
+  background-color: #efffd8;
   outline: none;
+  box-shadow: 0 0 10px #a8f57b;
+}
+
+.botaoSomar {
+  margin-top: 12px;
+  background: linear-gradient(135deg, #a8ff78, #78ffd6);
+  border: none;
+  color: #000;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.botaoSomar:hover {
+  transform: scale(1.07);
+  background: linear-gradient(135deg, #91ff6b, #5bf0c1);
+}
+
+/* ======== LISTA DE ITENS ======== */
+.listaItens {
+  background-color: #e8ffe8;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.listaItens h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.itens {
+  background-color: #adff2f;
+  border-radius: 10px;
+  padding: 8px 15px;
+  margin: 8px 0;
+  transition: all 0.3s ease;
+}
+
+.itens:hover {
+  background-color: #9efc47;
+  transform: scale(1.03);
+}
+
+.itens span {
+  font-weight: bold;
+  color: #2e8b57;
+}
+
+/* ======== ANIMAÇÃO ======== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
 }

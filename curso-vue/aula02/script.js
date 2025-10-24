@@ -30,20 +30,7 @@ const app = createApp({
                 {nome: 'item 5', preco: 30},
                 {nome: 'item 6', preco: 30},
                 {nome: 'item 7', preco: 30},
-                {nome: 'item 8', preco: 30},
-                {nome: 'item 9', preco: 30},
-                {nome: 'item 10', preco: 30},
-                {nome: 'item 11', preco: 30},
-                {nome: 'item 12', preco: 30},
-                {nome: 'item 13', preco: 30},
-                {nome: 'item 14', preco: 30},
-                {nome: 'item 15', preco: 30},
-                {nome: 'item 16', preco: 30},
-                {nome: 'item 17', preco: 30},
-                {nome: 'item 18', preco: 30},
-                {nome: 'item 19', preco: 30},
-                {nome: 'item 20', preco: 30}
-                
+                {nome: 'item 8', preco: 30}
             ]
         }
     },

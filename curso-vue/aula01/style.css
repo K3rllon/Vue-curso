@@ -1,0 +1,88 @@
+/* ======== ESTILO GERAL ======== */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #a8ff78, #78ffd6);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ======== CONTAINER PRINCIPAL ======== */
+.tela {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: #ffffffcc;
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+/* ======== TÍTULOS ======== */
+.titulo {
+  font-size: 2em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.quebra {
+  font-size: 1.1em;
+  color: #444;
+  margin-top: 30px;
+}
+
+/* ======== INPUTS ======== */
+.inputSoma {
+  width: 100%;
+  font-size: 18px;
+  padding: 10px 15px;
+  border: 2px solid #78ffd6;
+  border-radius: 10px;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.inputSoma:focus {
+  border-color: #5ee2b0;
+  background-color: #e7fff3;
+  outline: none;
+}
+
+/* ======== MENSAGENS ======== */
+.mensagem {
+  font-size: 1em;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.resultado {
+  margin-top: 20px;
+  font-weight: bold;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.acerto {
+  color: #2ecc71;
+}
+
+.erro {
+  color: #e74c3c;
+}
+
+/* ======== EFEITOS ======== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

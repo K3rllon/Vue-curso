@@ -1,27 +1,40 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-    <script src="script.js" defer></script>
-    <link rel="stylesheet" href="style.css" />
-    <title>Cadastro</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css" />
+  <title>Jogo da Palavra</title>
 </head>
 <body>
-    <div id="app">
-        <p>{{ mensagem }}</p>
+  <div id="app" class="tela">
+    <div class="container">
+      <h1 class="titulo">🎯 Jogo da Palavra</h1>
+      <p class="mensagem">{{ mensagem }}</p>
 
-        <h1>{{ nome }}</h1>
-        <input type="text" v-model="nome" />
+      <div class="bloco">
+        <label for="nome" class="label">Digite seu nome:</label>
+        <input id="nome" class="inputSoma" type="text" v-model="nome" placeholder="Seu nome aqui..." />
+      </div>
 
-        <h2  class="quebra">Tente acertar a palavra digitando a palavra a baixo</h2>
-        <div v-show="palavra !=''">
-            <p v-if="palavra == palavraCorreta">Acertou a palavra</p>
-            <p v-else>errou a palavra</p>
-        </div>
+      <h2 class="quebra">Tente acertar a palavra digitando abaixo:</h2>
 
-        <input type="text" v-model="palavra" />
+      <div class="bloco">
+        <input
+          class="inputSoma"
+          type="text"
+          v-model="palavra"
+          placeholder="Digite a palavra..."
+        />
+      </div>
+
+      <div v-show="palavra !== ''" class="resultado">
+        <p v-if="palavra === palavraCorreta" class="acerto">✅ Acertou a palavra!</p>
+        <p v-else class="erro">❌ Errou a palavra, tente novamente!</p>
+      </div>
     </div>
+  </div>
 </body>
 </html>
